@@ -5,7 +5,7 @@ const Hero = () => {
     <section className="flex flex-col md:flex-row items-center justify-between px-6 py-12 max-w-7xl mx-auto overflow-hidden">
       <div className="md:w-1/2 space-y-8">
         <h1 className="text-5xl md:text-6xl font-black leading-tight text-[#000]">
-          Dive into Delights <br /> Of Delectable <span className="text-[#39DB4A]">Food</span>
+          Dive into Delights <br /> Of Delectable <span className="text-[#39DB4A]">Food www</span>
         </h1>
         <p className="text-[#4A4A4A] text-lg max-w-md leading-relaxed">
           Where Each Plate Weaves a Story of Culinary Mastery and Passionate Craftsmanship
